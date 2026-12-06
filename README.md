@@ -3,9 +3,9 @@
 | | |
 |---|---|
 | **Course** | Software Quality Engineering |
-| **Student Name** | YOUR NAME HERE |
-| **Registration Number** | YOUR REG NO HERE |
-| **Semester & Section** | YOUR SEMESTER / SECTION HERE |
+| **Student Name** | Rahul kumar |
+| **Registration Number** | CSC-23F-141 |
+| **Semester & Section** | 7 SEMESTER/ 7C EVENING|
 | **Lab Instructor** | Hassan Raza |
 
 ## About this repository
